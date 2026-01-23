@@ -1,0 +1,5 @@
+*.dll
+__pycache__
+
+sierpinski.png
+mandelbrot.png

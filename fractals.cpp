@@ -1,11 +1,5 @@
 #include "./fractals.hpp"
 
-#ifdef _WIN32
-#define FRACTALS_API __declspec(dllexport)
-#else
-#define FRACTALS_API
-#endif
-
 inline bool match_rule(int rule_number, bool prev, bool cur, bool next)
 {
     return (rule_number >> ((prev << 2) + (cur << 1) + next)) & 1;
